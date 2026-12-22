@@ -10,6 +10,7 @@ making reels on [instagram](https://www.instagram.com/niewiemniczego) and [tikto
 
 **core** 
 ![angular](https://img.shields.io/badge/angular-DD0031?logo=angular&logoColor=white)
+![react](https://img.shields.io/badge/react-087EA4?logo=react&logoColor=white)
 ![typescript](https://img.shields.io/badge/typescript-3178C6?logo=typescript&logoColor=white)
 ![rxjs](https://img.shields.io/badge/rxjs-B7178C?logo=reactivex&logoColor=white)
 ![ngrx](https://img.shields.io/badge/ngrx-BA2BD2?logo=ngrx&logoColor=white)
